@@ -51,7 +51,7 @@ public class AllListingsFragment extends Fragment implements ListingsDataSuccess
     private static final String ARG_PARAM2 = "param2";
     private static final String MY_PREFS_NAME = "Shared_pref";
     private static final String DETAILS_PARCEABLE_OBJECT = "listingObject";
-    private static final String NYT_API_KEY = "ZaH04B0I3NNnaJCaycEM3df5adEGQpaF";
+    private static final String NYT_API_KEY = com.example.nyt.BuildConfig.NYT_API_KEY;
     private static final String LINK = "link";
 
     SharedPreferences sharedPrefs;
